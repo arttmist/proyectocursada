@@ -1,0 +1,121 @@
+<!--El doctype indica la version de html que estamos usando-->
+<!DOCTYPE html>
+<html lang="es">
+<!--definimos metadatos, titulos, links, css, js. Boton de iniciar sesion y de registrarse--> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivero Quilmes</title>   
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="./images/planticon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<header class="page-head">
+    <nav class="registro">
+        <div class="nav-left">
+            <p class="searcher">
+                <input type="text" id="buscar" placeholder="buscar productos">
+        </p>
+    </div> 
+    <div class="nav-center">
+        <h1>VIVERO BIO CITY </h1>
+    </div> 
+    <div class="nav-right">
+        <ul class="loading">
+        <li><a class = "boton" href="">Iniciar Sesion</a></li>
+        <li><a class = "boton" href="">Registrarse</a></li>
+        <li><a class = "boton" href="">Carrito</a></li>
+    </ul>
+</div>
+    </nav>
+<nav class="site-menu">
+    <ul class="main-menu"> <!--menu de navegacion del contenido de la pagina-->
+        <li class="card-plant"><a href="">Plantas</a></li>
+        <li class="card-pot"><a href="">Macetas</a></li>
+        <li class="card-seeds"><a href="">Semillas</a></li>
+        <li class="card-tools"><a href="">Herramientas</a></li>  
+        <li class="card-info"><a href="">Sobre nosotros</a></li>
+        <li class="card-contact"><a href="">Contactanos</a></li>
+    </ul> 
+</nav>
+    
+</header>
+
+<main class="content-main">  
+    <!--seccion de ofertas--> 
+    <div>
+    <h2><strong>OFERTAS SEMANALES</strong></h2>
+        <h3>OFERTA 1</h3> 
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nihil ipsum at totam a, porro asperiores eos libero nostrum qui 
+            error maxime consequuntur assumenda quia ratione voluptas similique voluptatum id!</p>
+            <a class="button">Comprar ahora</a>
+    </div>
+    <div>
+        <h3>OFERTA 2</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nihil ipsum at totam a, porro asperiores eos libero nostrum qui 
+            error maxime consequuntur assumenda quia ratione voluptas similique voluptatum id!</p>
+        <a class="button">Comprar ahora</a>
+        
+    </div>
+    <div>
+        <h3>OFERTA 3</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nihil ipsum at totam a, porro asperiores eos libero nostrum qui 
+            error maxime consequuntur assumenda quia ratione voluptas similique voluptatum id!</p>
+            <a class="button">Comprar ahora</a>
+    </div>
+    <div> 
+        <h3> OFERTA 4 </h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus nihil ipsum at totam a, porro asperiores eos libero nostrum qui 
+            error maxime consequuntur assumenda quia ratione voluptas similique voluptatum id!</p>
+            <a class="button">Comprar ahora</a>
+    </div>
+</main>
+
+<section class="info-us"> <!--info sobre la empresa-->
+    <h4><strong>SOBRE NOSOTROS</strong></h4>
+    <p class="first">QUIENES SOMOS <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis nemo inventore eligendi 
+        ullam nihil ipsa suscipit ipsum optio. Esse eligendi quaerat delectus vel voluptate eos ipsum? 
+        Eum atque maxime laborum?Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique 
+        voluptates voluptas tempora reprehenderit rerum odio at distinctio porro consequatur, tenetur 
+        quas inventore alias minima tempore accusamus, reiciendis, suscipit ipsa consequuntur.<br></p>
+    
+    <p>NUESTRAS PLANTAS <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis nemo inventore eligendi 
+        ullam nihil ipsa suscipit ipsum optio. Esse eligendi quaerat delectus vel voluptate eos ipsum? 
+        Eum atque maxime laborum?Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique 
+        voluptates voluptas tempora reprehenderit rerum odio at distinctio porro consequatur, tenetur 
+        quas inventore alias minima tempore accusamus, reiciendis, suscipit ipsa consequuntur.<br></p>
+    
+    <p>NUESTRO COMPROMISO CON EL MEDIO AMBIENTE <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis nemo inventore eligendi 
+        ullam nihil ipsa suscipit ipsum optio. Esse eligendi quaerat delectus vel voluptate eos ipsum? 
+        Eum atque maxime laborum?Lorem ipsum dolor sit amet, consectetur adipisicing elit. Similique 
+        voluptates voluptas tempora reprehenderit rerum odio at distinctio porro consequatur, tenetur 
+        quas inventore alias minima tempore accusamus, reiciendis, suscipit ipsa consequuntur.<br></p>
+    </section>
+
+<footer> <!--medios de pago, redes sociales, newsletter, copyrigth-->
+    <p> MEDIOS DE PAGO</p>
+    <p> NUESTRAS REDES SOCIALES 
+        <a href="https://www.instagram.com/"  title="logotipo de instagram">
+        <img src="./images/logotipo-de-instagram.png" alt="icono de instagram" width="20">
+        </a>
+        <a href="https://facebook.com/" target="_blank">
+        <img src="./images/logo-facebook.png" alt="icono de facebook" width="20">
+        </a>
+        <a href="https://whatsapp.com/" target="_blank">
+        <img src="./images/logo-whatsapp.png" alt="icono de whatsapp" width="20">
+        </a>
+    </p>
+    <p> SUSCRIBITE A NUESTRO NEWSLETER! <br>Queres recibir nuestras ofertas y novedades? Registrate ya mismo! <br></p>
+        <form>
+            <p><label for="Email">Email<input type="email" id="Email"> </label></p> <button>Enviar</button>
+        </form>
+    <h5>Dejanos tu consulta</h5>
+    <h5>Contactanos</h5>
+</footer>
+</body>
+</html>
+

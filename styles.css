@@ -1,0 +1,171 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav.registro{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color:rgb(65, 99, 58);
+    margin:0;
+    padding: 1em;
+    
+    background-position:top;
+    background-size: cover;
+    height: 8.5em;
+}
+.nav-left,
+.nav-center,
+.nav-right{
+    flex: 1;
+}
+
+.nav-center{
+    text-align: center;
+}
+.nav-right{
+    display: flex;
+    justify-content: flex-end;
+}
+ul.loading{
+    display: flex;
+    gap: 1em;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.loading .boton{
+    background-color: #315514; /* verde */
+    color: white;
+    padding: 7px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 0.8em;
+    transition: 0.5s;
+}
+
+ul.loading .boton:hover{
+    background-color: rgb(48, 126, 41);
+}
+
+h1{
+    font-family:'roboto',sans-serif;
+    font-size: 1.8em;
+    font-style:oblique;
+    text-align: center;
+    padding:0;
+    margin: 0;
+    color:rgb(252, 255, 252);
+}
+
+p.searcher{
+    text-align: left;
+
+}
+
+/* Contenedor del menú */
+.site-menu {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background-color: #dbdbdb;
+  background-image: url(./images/unnamed.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+/* Grilla de 3 columnas */
+.main-menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas fijas */
+  gap:90px; /* separación entre tarjetas */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Estilo de cada tarjeta */
+.main-menu li {
+  background-color: #ffffff;
+  border-radius: 5px;
+  background-size: contain;
+  background-position: center;
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.main-menu li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Enlaces dentro de las tarjetas */
+.main-menu li a {
+  text-decoration: none;
+  color: #47961a;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.card-plant{
+    background-image: url(./images/chica-planta.jpg);
+    background-size: cover;
+}
+
+.card-pot{
+    background-image: url(./images/maceta-ceramica.png);
+    background-size: cover;
+}
+
+.card-seeds{
+    background-image: url(./images/semillas-amapola.png);
+}
+
+.card-tools{
+    background-image: url(./images/tools.jpg);
+}
+
+.card-info{
+    background-image: url(./images/persons.jpg);
+}
+
+.card-contact{
+    background-image: url(./images/);
+}
+
+
+h3{
+    text-align: center;
+    font-size: 1em;
+    color: rgb(66, 66, 14);
+}
+
+.info-us{
+    background-image: url(./images/banner.png);
+    background-size: cover;
+    background-position: center;
+}
+
+h4{
+    text-align: center;
+    color: rgb(42, 107, 42);
+    font-size: 30px;
+}
+
+.info-us p{
+    text-align: center;
+    color: rgb(122, 248, 105);
+    padding: 1em;
+    margin: 1em;
+
+}
